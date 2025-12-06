@@ -1,0 +1,64 @@
+*{
+  background-image: url("https://bjc.gamblingzion.com/uploads/2020/09/blackjack-1600x891-1.jpg"); 
+}
+
+body {
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px black;
+}
+
+#game-container {
+    width: 400px;
+    margin: auto;
+    margin-top: 40px;
+    padding: 20px;
+    background: #0b5394;
+    border-radius: 20px;
+    box-shadow: 0 0 15px #021526;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#start-btn {
+    background: #6aa84f;
+}
+
+#newcard-btn {
+    background: #f1c232;
+}
+
+#start-btn:hover {
+    background: #8fce00;
+}
+
+#newcard-btn:hover {
+    background: #ffd966;
+}
+
+#message {
+    font-size: 22px;
+    margin-top: 15px;
+    background-color: #0b5394;
+}
+
+#cards,
+#sum {
+    font-size: 20px;
+    margin-top: 10px;
+    background-color: #0b5394;
+}
